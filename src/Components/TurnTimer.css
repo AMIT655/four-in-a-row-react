@@ -1,0 +1,9 @@
+.turn-timer {
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.turn-timer .time {
+    margin-right: 8px;
+}

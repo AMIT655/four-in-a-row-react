@@ -1,0 +1,29 @@
+.cell {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid #999;
+    margin: 4px;
+    box-sizing: border-box;
+    cursor: pointer;
+    background-color: white;
+    position: relative;
+}
+
+
+@keyframes token-fall {
+    0% {
+        transform: translateY(-350px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.cell-fall {
+    animation: token-fall 0.35s ease-out;
+}
+
+
+
+
